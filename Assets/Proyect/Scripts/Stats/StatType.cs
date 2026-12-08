@@ -1,0 +1,1 @@
+public enum StatType { Hunger, Thirst, Health, Sanity }
